@@ -1,0 +1,37 @@
+/* Complements the original security form without altering its behavior. */
+.auth-body .login-page {min-height:100dvh;display:grid;grid-template-columns:1fr 1fr;}
+.auth-body .login-hero {display:flex;padding:120px clamp(32px,5vw,80px) 56px;justify-content:start;flex-direction:column;background:var(--color-bg);}
+.auth-body .login-heroContent {order:0;}
+.auth-body .login-heroBg {position:static;height:auto;order:1;margin-top:30px;border-radius:20px;background:#fffae9;overflow:hidden;}
+.auth-body .login-heroBg img {width:100%;max-width:540px;height:auto;opacity:1;filter:none;mix-blend-mode:multiply;object-fit:contain;}
+.auth-body .login-heroTitle {font-size:clamp(32px,3.3vw,48px);letter-spacing:-1.5px;line-height:1.1;}
+.auth-body .login-heroTitle span {color:var(--color-accent-light);}
+.auth-body .login-heroTag {color:var(--color-accent-light);background:var(--color-accent-soft);border:1px solid var(--color-border);}
+.auth-body .login-heroDesc {max-width:400px;margin-bottom:24px;line-height:1.8;color:var(--color-text-2);}
+.auth-body .login-statNum {font-size:15px;letter-spacing:0;}
+.auth-body .login-statLabel {font-size:10px;line-height:1.6;}
+.auth-body .login-heroStats {gap:24px;}
+.auth-body .login-right {min-width:0;width:auto;padding:110px 40px 64px;}
+.auth-body .login-card {max-width:380px;}
+.auth-body .login-logoIcon {width:50px;height:50px;background:#fff1d9;padding:3px;border-radius:13px;}
+.auth-body .login-logoIcon img {width:100%;height:100%;object-fit:contain;}
+.auth-body .login-title {font-size:30px;letter-spacing:-1px;}
+.auth-body .login-logoName {font-size:22px;}
+.auth-body .login-subtitle {font-size:14px;margin-top:8px;}
+.auth-body .login-inputWrapper {min-height:50px;}
+.auth-body .login-input {min-width:0;}
+.auth-body .login-input:is(:autofill, :-webkit-autofill) {
+  color:var(--color-text) !important;
+  -webkit-text-fill-color:var(--color-text) !important;
+  caret-color:var(--color-text);
+  -webkit-box-shadow:0 0 0 1000px var(--color-bg-3) inset !important;
+  box-shadow:0 0 0 1000px var(--color-bg-3) inset !important;
+}
+.auth-body .login-input:focus-visible {outline:0;}
+.auth-body .login-eyeBtn {min-width:32px;min-height:36px;justify-content:center;}
+.auth-body .login-errorBox {line-height:1.7;align-items:start;}
+.auth-body .login-errorBox svg {margin-top:5px;}
+.auth-body .login-theme {position:absolute;z-index:2;top:26px;right:30px;font-size:12px;min-height:42px;}
+.login-back {position:absolute;top:32px;left:32px;z-index:2;font-size:12px;min-height:32px;display:flex;align-items:center;gap:8px;color:var(--color-text-2);}
+.login-back:hover {color:var(--color-accent-light);}
+@media(max-width:900px) {.auth-body .login-page {grid-template-columns:1fr;}.auth-body .login-hero {display:none;}.auth-body .login-right {min-height:100dvh;padding:110px 24px 60px;}.login-back {left:20px;}.auth-body .login-theme {right:20px;}.auth-body .login-title {font-size:28px;}}

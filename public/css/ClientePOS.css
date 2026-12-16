@@ -1,0 +1,31 @@
+/* Customer selection is shared by direct sales, table orders and checkout. */
+.pos-clientBox {
+  display:grid;
+  gap:10px;
+  min-width:0;
+  margin:0 0 20px;
+  padding:16px;
+  border:1px solid var(--color-border);
+  border-radius:12px;
+  background:var(--color-bg-3);
+  color:var(--color-text);
+  font-size:13px;
+  line-height:1.6;
+}
+.pos-clientBox>label {display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600;}
+.pos-clientBox>label>span {font-size:10px;font-weight:500;padding:2px 7px;border-radius:99px;background:var(--color-surface-2);color:var(--color-text-2);}
+.pos-clientBox :is(input,select) {display:block;width:100%;min-width:0;min-height:44px;padding:10px 12px;border:1px solid var(--color-border-2);border-radius:9px;background:var(--color-surface);color:var(--color-text);-webkit-text-fill-color:var(--color-text);font:inherit;}
+.pos-clientBox input::placeholder {color:var(--color-text-2);opacity:1;}
+.pos-clientBox p {margin:0;font-size:12px;color:var(--color-text-2);overflow-wrap:anywhere;}
+.pos-clientActions {display:grid;gap:7px;}
+.pos-clientBox button,.pos-clientActions a {display:flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:9px 12px;border:1px solid var(--color-border-2);border-radius:9px;background:var(--color-surface-2);color:var(--color-text);font:inherit;font-size:12px;text-align:center;cursor:pointer;}
+.pos-clientActions a {color:var(--color-accent-light);background:transparent;border-color:transparent;}
+.pos-clientActions a:hover,.pos-clientBox button:hover:not(:disabled) {border-color:var(--color-accent);background:var(--color-accent-soft);color:var(--color-accent-light);}
+.pos-clientBox button:disabled {opacity:.5;cursor:not-allowed;}
+#posClientResults {display:grid;gap:6px;max-height:190px;overflow:auto;}
+#posClientResults:empty {display:none;}
+#posClientResults button {justify-content:flex-start;text-align:left;overflow-wrap:anywhere;}
+#posBenefitBox:not([hidden]) {display:grid;gap:10px;padding:12px;border:1px solid var(--color-success);border-radius:9px;background:var(--color-success-soft);font-size:12px;}
+#posDiscount:not(:empty) {color:var(--color-success);font-weight:600;}
+.pos-container[data-pedido-modo=cobrar] .pos-clientActions {display:none;}
+@media(max-width:480px) {.pos-clientBox {padding:14px;}}

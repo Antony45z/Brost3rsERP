@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+# SRI compara bytes exactos. Git debe entregar estos archivos tal como están versionados.
+public/css/*.css -text
+public/js/*.js -text
+
+*.blade.php diff=html
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+
+/.github export-ignore
+CHANGELOG.md export-ignore
+.styleci.yml export-ignore

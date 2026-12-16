@@ -1,0 +1,23 @@
+dialog.rec-modalXL {--dialog-width:760px;}
+.rec-note,.rec-hint,.rec-limitante {color:var(--color-text-2);line-height:1.5;}
+.rec-note,.rec-summary {margin-block:16px;}
+.rec-summary {display:flex;flex-wrap:wrap;gap:16px;}
+.rec-sumLabel,.rec-lineHead,.rec-caption {font-size:12px;color:var(--color-text-2);}
+.rec-sumValue,.rec-lnCosto {font-weight:600;font-variant-numeric:tabular-nums;}
+.rec-lineHead,.rec-linea {
+  display:grid;
+  grid-template-columns:minmax(140px,2.2fr) repeat(4,minmax(0,1fr)) auto;
+  align-items:center;
+  gap:8px;
+}
+.rec-linea {padding-block:12px;border-bottom:1px solid var(--color-border);}
+.rec-linea :is(input,select) {width:100%;min-width:0;margin:0;}
+.rec-linea .rec-caption {display:none;}
+.rec-error {color:var(--color-danger);}
+@media (max-width:700px) {
+  .rec-lineHead {display:none;}
+  .rec-linea {grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:10px;}
+  .rec-linea label:first-child {grid-column:1/-1;}
+  .rec-linea .rec-caption {display:block;margin-bottom:4px;}
+  .rec-linea button {justify-self:start;}
+}

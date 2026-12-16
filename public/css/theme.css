@@ -1,0 +1,117 @@
+/* Shared tokens are defined at the root, including detached dialogs. */
+:root {
+  --caja-border:var(--color-border);
+  --caja-border-2:var(--color-border-2);
+  --caja-btn-bg:var(--color-surface-2);
+  --caja-btn-border:var(--color-border-2);
+  --caja-btn-color:var(--color-text);
+  --caja-card:var(--color-surface);
+  --caja-card-2:var(--color-surface);
+  --caja-inp-bg:var(--color-surface-2);
+  --caja-inp-border:var(--color-border-2);
+  --caja-row-sub:var(--color-surface-2);
+  --caja-text-1:var(--color-text);
+  --caja-text-2:var(--color-text-2);
+  --caja-text-faint:var(--color-text-2);
+  --caja-text-muted:var(--color-text-2);
+  --dash-bar-track:var(--color-surface-2);
+  --dash-border:var(--color-border);
+  --dash-card:var(--color-surface);
+  --dash-row-bg:var(--color-surface-2);
+  --dash-text-1:var(--color-text);
+  --dash-text-2:var(--color-text-2);
+  --dash-text-faint:var(--color-text-2);
+  --dash-text-muted:var(--color-text-2);
+  --dash-tooltip-bg:var(--color-surface);
+  --i-bar-bg:var(--color-surface-2);
+  --i-border:var(--color-border);
+  --i-border-2:var(--color-border-2);
+  --i-btn-bg:var(--color-surface-2);
+  --i-btn-color:var(--color-text);
+  --i-inp-bg:var(--color-surface-2);
+  --i-inp-border:var(--color-border-2);
+  --i-modal-bg:var(--color-surface);
+  --i-row-border:var(--color-border);
+  --i-surface:var(--color-surface);
+  --i-tab-bg:var(--color-surface);
+  --i-tag-bg:var(--color-surface-2);
+  --i-text-1:var(--color-text);
+  --i-text-2:var(--color-text-2);
+  --i-text-faint:var(--color-text-2);
+  --i-text-muted:var(--color-text-2);
+  --i-text-sub:var(--color-text-2);
+  --p-available-bg:var(--color-success-soft);
+  --p-available-c:var(--color-success);
+  --p-bg:var(--color-bg);
+  --p-border:var(--color-border);
+  --p-border-2:var(--color-border-2);
+  --p-btn-bg:var(--color-surface-2);
+  --p-btn-color:var(--color-text);
+  --p-inp-bg:var(--color-surface-2);
+  --p-inp-border:var(--color-border-2);
+  --p-modal-bg:var(--color-surface);
+  --p-paused-bg:var(--color-surface-2);
+  --p-paused-c:var(--color-text-2);
+  --p-row-border:var(--color-border);
+  --p-select-bg:var(--color-surface-2);
+  --p-surface:var(--color-surface);
+  --p-tag-bg:var(--color-surface-2);
+  --p-text-1:var(--color-text);
+  --p-text-2:var(--color-text-2);
+  --p-text-faint:var(--color-text-2);
+  --p-text-muted:var(--color-text-2);
+  --pos-add-bg:var(--color-accent-soft);
+  --pos-add-border:var(--color-border);
+  --pos-bg:var(--color-bg);
+  --pos-border:var(--color-border);
+  --pos-border-2:var(--color-border-2);
+  --pos-card:var(--color-surface);
+  --pos-btn-bg:var(--color-surface-2);
+  --pos-btn-bg-hover:var(--color-surface-2);
+  --pos-change:var(--color-success);
+  --pos-input-bg:var(--color-surface-2);
+  --pos-row-bg:var(--color-surface-2);
+  --pos-surface:var(--color-surface);
+  --pos-text:var(--color-text);
+  --pos-text-1:var(--color-text);
+  --pos-text-2:var(--color-text-2);
+  --pos-text-faint:var(--color-text-2);
+  --pos-text-muted:var(--color-text-2);
+}
+.prod-modal,.prod-qrModal,.inv-modal,.inv-modalWide,.caja-modal,.mg-dialog,.nb-dropdown {
+  background:var(--color-surface,#202020);color:var(--color-text,#f0f0f0);
+  opacity:1;border:1px solid var(--color-border-2);box-shadow:var(--shadow-lg);
+}
+.prod-modal,.prod-qrModal,.inv-modal,.inv-modalWide,.caja-modal {
+  flex-shrink:0;max-width:min(var(--dialog-width,420px),calc(100vw - 40px));max-height:calc(100dvh - 40px);overflow:auto;
+}
+.prod-modal {--dialog-width:400px;}
+.prod-qrModal {--dialog-width:320px;}
+.recipe-modal {--dialog-width:760px;}
+.inv-modal {--dialog-width:380px;}
+.inv-modalWide {--dialog-width:420px;}
+.caja-modal {--dialog-width:480px;}
+[hidden] {display:none !important;}
+.mg-dialog::backdrop {background:rgba(0,0,0,.68);}
+:is(.prod-modal,.inv-modal,.inv-modalWide,.caja-modal) :is(input,select,textarea),
+.recipe-modal input,.recipe-modal select,.mg-dialog input,.mg-dialog select,
+.caja-fondoInput {
+  background:var(--color-bg-3);color:var(--color-text);border-color:var(--color-border-2);
+  -webkit-text-fill-color:var(--color-text);caret-color:var(--color-text);
+}
+input::placeholder,textarea::placeholder {color:var(--color-text-2);opacity:1;}
+select option {background:var(--color-surface);color:var(--color-text);}
+.caja-actor {display:block;font-size:12px;margin-top:5px;color:var(--color-text-2);}
+.login-page,.login-hero {background:var(--color-bg);color:var(--color-text);}
+.login-right {background:var(--color-surface);}
+.login-heroTitle,.login-statNum,.login-logoName,.login-title,.login-label,.login-input {color:var(--color-text);}
+.login-heroDesc,.login-statLabel,.login-subtitle,.login-hint,.login-hint span {color:var(--color-text-2);}
+.login-inputWrapper {background:var(--color-bg-3);border-color:var(--color-border-2);color:var(--color-text-2);}
+.login-input {background:transparent;-webkit-text-fill-color:var(--color-text);}
+.login-input::placeholder,.login-inputWrapper svg,.login-eyeBtn {color:var(--color-text-2);}
+.login-errorBox,.login-errorBox svg {color:var(--color-danger);}
+.login-theme {position:absolute;right:24px;top:20px;padding:9px 14px;border-radius:9px;background:var(--color-surface-2);color:var(--color-text);border:1px solid var(--color-border-2);cursor:pointer;}
+@media(max-width:650px) {
+  .prod-modal,.prod-qrModal,.inv-modal,.inv-modalWide,.caja-modal {max-width:min(var(--dialog-width,420px),calc(100vw - 24px));max-height:calc(100dvh - 24px);}
+  .prod-headerBtns {flex-wrap:wrap;}
+}

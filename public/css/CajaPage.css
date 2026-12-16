@@ -1,0 +1,439 @@
+.caja-closedPage {
+  padding: 28px 32px;
+  max-width: 520px;
+  margin: 0 auto;
+  font-family: 'DM Sans', sans-serif;
+}
+.caja-page {
+  padding: 28px 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: 'DM Sans', sans-serif;
+}
+.caja-pageTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--caja-text-1);
+  margin: 0 0 4px;
+  letter-spacing: -0.5px;
+}
+.caja-pageDate {
+  font-size: 13px;
+  color: var(--caja-text-muted);
+  margin: 0 0 40px;
+  text-transform: capitalize;
+}
+.caja-pageDateInline {
+  font-size: 13px;
+  color: var(--caja-text-muted);
+  margin: 0;
+  text-transform: capitalize;
+}
+.caja-pageDateInline strong {
+  color: var(--caja-text-2);
+}
+.caja-card {
+  background: var(--caja-card);
+  border: 1px solid var(--caja-border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.caja-closedCard {
+  background: var(--caja-card);
+  border: 1px solid var(--caja-border);
+  border-radius: 16px;
+  padding: 32px;
+  text-align: center;
+}
+.caja-closedIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: rgba(232, 93, 4, 0.1);
+  border: 1px solid rgba(232, 93, 4, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+.caja-closedTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--caja-text-1);
+  margin: 0 0 6px;
+}
+.caja-closedSub {
+  font-size: 13px;
+  color: var(--caja-text-muted);
+  margin: 0 0 28px;
+}
+.caja-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+.caja-headerLeft {
+  flex: 1;
+}
+.caja-titleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+.caja-openBadge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: rgba(74, 222, 128, 0.12);
+  color: #4ade80;
+}
+.caja-headerBtns {
+  display: flex;
+  gap: 10px;
+}
+.caja-metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.caja-metricLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--caja-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0 0 6px;
+}
+.caja-metricValue {
+  font-size: 26px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+.caja-metodosGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.caja-metodoCard {
+  background: var(--caja-card);
+  border-radius: 12px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.caja-metodoIcon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+.caja-metodoLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--caja-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0 0 2px;
+}
+.caja-metodoMonto {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+.caja-tableWrap {
+  background: var(--caja-card);
+  border: 1px solid var(--caja-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.caja-tableHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--caja-border);
+}
+.caja-tableTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--caja-text-1);
+  margin: 0;
+}
+.caja-filterBtns {
+  display: flex;
+  gap: 6px;
+}
+.caja-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.caja-th {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--caja-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+}
+.caja-td {
+  padding: 12px 16px;
+}
+.caja-tdHora {
+  padding: 12px 16px;
+  font-size: 12px;
+  color: var(--caja-text-muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+.caja-tdDesc {
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--caja-text-2);
+  max-width: 300px;
+}
+.caja-emptyMsg {
+  text-align: center;
+  padding: 40px;
+  color: var(--caja-text-faint);
+  font-size: 13px;
+}
+.caja-badge {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+.caja-inputWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--caja-inp-bg);
+  border: 1px solid var(--caja-inp-border);
+  border-radius: 9px;
+  padding: 0 14px;
+}
+.caja-inputPrefix {
+  font-size: 15px;
+  color: var(--caja-text-muted);
+  font-weight: 600;
+}
+.caja-inputBase {
+  background: none;
+  border: none;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--caja-text-1);
+}
+.caja-inputFull {
+  color: var(--caja-text-1);
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 13px;
+  background: var(--caja-inp-bg);
+  border: 1px solid var(--caja-inp-border);
+  border-radius: 9px;
+}
+.caja-inputFull::placeholder {
+  color: var(--caja-text-faint);
+}
+.caja-inputLarge {
+  color: var(--caja-text-1);
+  background: transparent;
+  border: 0;
+  min-width: 0;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+  flex: 1;
+  padding: 13px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+.caja-inputLarge::placeholder {
+  color: var(--caja-text-faint);
+}
+.caja-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--caja-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  display: block;
+}
+.caja-btnGhost {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--caja-btn-bg);
+  border: 1px solid var(--caja-btn-border);
+  color: var(--caja-btn-color);
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: background 0.12s;
+}
+.caja-btnGhost:hover {
+  background: var(--caja-border);
+}
+.caja-btnDanger {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  color: #f87171;
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+.caja-btnPrimary {
+  flex: 1;
+  background: #e85d04;
+  border: none;
+  color: #fff;
+  border-radius: 9px;
+  padding: 11px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+.caja-btnSecondary {
+  flex: 1;
+  background: var(--caja-btn-bg);
+  border: 1px solid var(--caja-btn-border);
+  color: var(--caja-text-muted);
+  border-radius: 9px;
+  padding: 11px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+.caja-btnDangerFull {
+  flex: 1;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #f87171;
+  border-radius: 9px;
+  padding: 11px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+}
+.caja-btnPrimaryFull {
+  width: 100%;
+  padding: 14px;
+  background: #e85d04;
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  letter-spacing: 0.2px;
+}
+.caja-modal {
+  background: var(--caja-card-2);
+  border: 1px solid var(--caja-border-2);
+  border-radius: 16px;
+  padding: 28px;
+  width: 90%;
+}
+.caja-modalTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--caja-text-1);
+  margin: 0 0 20px;
+}
+.caja-modalBtns {
+  display: flex;
+  gap: 10px;
+}
+.caja-cierreResumen {
+  background: var(--caja-row-sub);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+.caja-cierreRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--caja-border);
+}
+.caja-cierreRowLabel {
+  font-size: 13px;
+  color: var(--caja-text-muted);
+}
+.caja-cierreTotal {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0 0;
+}
+.caja-cierreTotalLabel {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--caja-text-1);
+}
+.caja-difBox {
+  border-radius: 9px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+.caja-difLabel {
+  font-size: 12px;
+  color: var(--caja-text-muted);
+  margin: 0 0 4px;
+}
+.caja-difValue {
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+.caja-tipoBtn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  text-transform: capitalize;
+  transition: background 0.12s;
+}
+.caja-metodBtn {
+  flex: 1;
+  padding: 9px;
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  border: none;
+  text-transform: capitalize;
+}
+.caja-fondoWrap {
+  text-align: left;
+  margin-bottom: 20px;
+}

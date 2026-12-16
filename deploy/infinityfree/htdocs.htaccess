@@ -1,0 +1,8 @@
+RewriteEngine On
+
+# Mantener Laravel dentro de htdocs sin exponer sus archivos privados.
+RewriteRule (^|/)\.(?!well-known(?:/|$)) - [F,NC,L]
+RewriteRule ^(?:app|bootstrap|config|database|deploy|docs|resources|routes|scripts|storage|tests|vendor)(?:/|$) - [F,NC,L]
+RewriteRule ^(?:artisan|composer\.(?:json|lock)|phpunit\.xml|README\.md|package\.json)(?:/|$) - [F,NC,L]
+RewriteRule ^public/ - [L]
+RewriteRule ^(.*)$ public/$1 [L]

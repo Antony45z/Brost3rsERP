@@ -1,0 +1,325 @@
+.dash-page {
+  padding: 28px 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'DM Sans', sans-serif;
+}
+.dash-header {
+  margin-bottom: 28px;
+}
+.dash-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--dash-text-1);
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+.dash-subtitle {
+  font-size: 13px;
+  color: var(--dash-text-muted);
+  margin: 4px 0 0;
+  text-transform: capitalize;
+}
+.dash-card {
+  background: var(--dash-card);
+  border: 1px solid var(--dash-border);
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+.dash-cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.dash-cardTitle {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--dash-text-1);
+  margin: 0 0 4px;
+}
+.dash-cardSub {
+  font-size: 12px;
+  color: var(--dash-text-muted);
+  margin: 0 0 20px;
+}
+.dash-metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.dash-metricCard {
+  background: var(--dash-card);
+  border: 1px solid var(--dash-border);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+.dash-metricLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--dash-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0 0 8px;
+}
+.dash-metricValue {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 4px;
+  letter-spacing: -0.5px;
+}
+.dash-metricSub {
+  font-size: 12px;
+  color: var(--dash-text-faint);
+  margin: 0;
+}
+.dash-midRow {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.dash-chartWrap {
+  width: 100%;
+  height: 220px;
+}
+.dash-legend {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+.dash-legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: var(--dash-text-muted);
+}
+.dash-legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+.dash-insightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.dash-insightCol > .dash-card {
+  flex: 1;
+}
+.dash-operativo-prioridades .dash-cardSub {
+  margin: .4rem 0 0;
+}
+.dash-operativo-lista {
+  display: grid;
+  gap: .45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.dash-operativo-lista .dash-pedidoInfo {
+  flex: 1 1 11rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.dash-operativo-lista .dash-pedidoItems {
+  display: block;
+}
+.dash-insightTag {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--dash-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin: 0 0 10px;
+}
+.dash-insightName {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--dash-text-1);
+  margin: 0 0 2px;
+}
+.dash-insightAccent {
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+.dash-insightNote {
+  font-size: 12px;
+  color: var(--dash-text-faint);
+  margin: 0;
+  line-height: 1.5;
+}
+.dash-tooltip {
+  background: var(--dash-tooltip-bg);
+  border: 1px solid var(--dash-border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+.dash-tooltipLabel {
+  font-size: 12px;
+  color: var(--dash-text-muted);
+  margin: 0 0 4px;
+}
+.dash-bottomRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.dash-pedidosList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.dash-pedidoRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--dash-row-bg);
+}
+.dash-pedidoId {
+  font-size: 11px;
+  color: var(--dash-text-faint);
+  font-family: 'JetBrains Mono', monospace;
+  min-width: 42px;
+}
+.dash-pedidoInfo {
+  flex: 1;
+  min-width: 0;
+}
+.dash-pedidoCliente {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--dash-text-1);
+  margin: 0;
+}
+.dash-pedidoItems {
+  font-size: 11px;
+  color: var(--dash-text-faint);
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dash-pedidoTotal {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--dash-text-1);
+  min-width: 40px;
+  text-align: right;
+}
+.dash-estadoBadge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.dash-stockList {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.dash-stockRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  transition: background 0.12s;
+}
+.dash-stockNombre {
+  font-size: 12px;
+  color: var(--dash-text-1);
+  flex: 1;
+}
+.dash-stockBarTrack {
+  width: 80px;
+  height: 4px;
+  background: var(--dash-bar-track);
+  border-radius: 2px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.dash-stockBarFill {
+  height: 100%;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.dash-stockNum {
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 28px;
+  text-align: right;
+  color: var(--dash-text-2);
+}
+.dash-ghostBtn {
+  background: none;
+  border: 1px solid var(--dash-border);
+  border-radius: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  color: var(--dash-text-muted);
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: border-color 0.12s, color 0.12s;
+}
+.dash-ghostBtn:hover {
+  border-color: var(--dash-text-muted);
+  color: var(--dash-text-1);
+}
+.dash-alertaBadge {
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+  background: rgba(245, 158, 11, 0.12);
+  color: #f59e0b;
+}
+/* ── Barras del grafico (reemplaza el chart de Recharts por CSS simple) ── */
+.dash-barChart {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+  width: 100%;
+  height: 100%;
+  padding: 0 4px;
+}
+.dash-barGroup {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  height: 100%;
+  min-width: 0;
+}
+.dash-barGroup .dash-bar {
+  width: 40%;
+  border-radius: 4px 4px 0 0;
+  min-height: 2px;
+  transition: height .2s ease;
+}
+.dash-barGroup .dash-bar.ingreso { background: var(--color-accent); opacity: .85; }
+.dash-barGroup .dash-bar.vendidos { background: #3b82f6; opacity: .75; }
+.dash-barLabels {
+  display: flex;
+  gap: 18px;
+  padding: 0 4px;
+  margin-top: 6px;
+}
+.dash-barLabels span {
+  flex: 1;
+  text-align: center;
+  font-size: 11px;
+  color: var(--dash-text-muted, var(--color-text-2));
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+

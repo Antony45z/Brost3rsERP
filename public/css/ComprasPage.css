@@ -1,0 +1,116 @@
+.ab-compra-lista .ab-compra-filtros {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(160px, 1fr) auto;
+    align-items: end;
+}
+.ab-compra-filtros :is(label, input, select) { min-width: 0; }
+.ab-compra-filtro-acciones { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+.ab-compra-filtro-acciones :is(a, button) { min-height: 44px; }
+.ab-compra-lista .ab-table th:last-child { width: 1%; }
+.ab-compra-lista .ab-table tbody th[scope="row"] {
+    color: var(--color-text);
+    font-size: .84rem;
+    font-weight: 650;
+    letter-spacing: normal;
+    text-transform: none;
+}
+.ab-compra-lista .ab-table :is(th, td) small {
+    display: block;
+    margin-top: .22rem;
+    color: var(--color-text-2);
+    font-weight: 400;
+}
+.ab-compra-lista .ab-table td:last-child .ab-control { white-space: nowrap; }
+.ab-pill[data-recepcion] { display: inline-block; white-space: normal; }
+.ab-pill[data-recepcion="pedido"] { color: var(--color-info); }
+.ab-pill[data-recepcion="parcial"] { color: var(--color-warning); }
+.ab-pill[data-recepcion="recibida"] { color: var(--color-success); }
+.ab-pill[data-recepcion="anulada"] { color: var(--color-danger); }
+.ab-compra-identidad { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 1rem; margin-block: .6rem 1.1rem; }
+.ab-compra-detalle > .ab-actions { justify-content: flex-start; margin-bottom: 1rem; }
+
+.ab-compra-editor { max-width: 70rem; margin-inline: auto; }
+.ab-compra-form { display: grid; gap: 1.25rem; margin-top: 1rem; }
+.ab-compra-datos label { min-width: 0; }
+.ab-compra-datos textarea { min-height: 44px; resize: vertical; }
+.ab-compra-form label small { display: inline; font-weight: 400; color: var(--color-text-2); }
+.ab-compra-insumos { min-width: 0; border: 0; padding: 0; margin: 0; }
+.ab-compra-insumos legend { font-size: 1rem; font-weight: 700; margin-bottom: .3rem; padding: 0; }
+.ab-compra-insumos > p { margin-bottom: .8rem; }
+.ab-compra-insumos [data-filas] { display: grid; gap: .75rem; }
+.ab-compra-insumos [data-agregar] { margin-top: .75rem; }
+.ab-compra-linea {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.6fr) repeat(3, minmax(100px, 1fr));
+    grid-template-areas: "insumo cantidad factor precio" "presentacion conversion conversion quitar";
+    align-items: end;
+    column-gap: .75rem;
+    row-gap: .7rem;
+    min-width: 0;
+    padding: .85rem;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+}
+.ab-compra-linea label { min-width: 0; }
+.ab-compra-linea input, .ab-compra-linea select { width: 100%; min-width: 0; font-variant-numeric: tabular-nums; }
+.ab-compra-insumo { grid-area: insumo; }
+.ab-compra-cantidad { grid-area: cantidad; }
+.ab-compra-factor { grid-area: factor; }
+.ab-compra-precio { grid-area: precio; }
+.ab-compra-presentacion { grid-area: presentacion; }
+.ab-compra-conversion {
+    grid-area: conversion;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: .25rem 1rem;
+    padding-block: .6rem;
+    color: var(--color-text-2);
+}
+.ab-compra-conversion strong { color: var(--color-text); font-variant-numeric: tabular-nums; }
+.ab-dialog .ab-compra-quitar, .ab-compra-quitar {
+    grid-area: quitar;
+    justify-self: end;
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0;
+    font-size: 1.25rem;
+}
+.ab-compra-pie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .65rem 1rem;
+    padding-block: .8rem;
+    border-top: 1px solid var(--color-border);
+    background: var(--color-surface);
+}
+.ab-compra-total { flex: 1 1 12rem; }
+.ab-compra-total > div { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem .8rem; }
+.ab-compra-total output { font-size: 1.25rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.ab-compra-total small { color: var(--color-text-2); }
+.ab-compra-acciones { margin-inline-start: auto; }
+.ab-compra-form button { min-height: 44px; }
+@media (min-height: 620px) {
+    .ab-dialog:has(.ab-compra-form) { scroll-padding-bottom: 8rem; }
+    .ab-dialog .ab-compra-pie { position: sticky; inset-block-end: 0; z-index: 1; }
+}
+@media (max-width: 760px) {
+    .ab-compra-lista .ab-compra-filtros { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ab-compra-linea {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: "insumo insumo" "cantidad factor" "precio presentacion" "conversion quitar";
+    }
+}
+@media (max-width: 480px) {
+    .ab-compra-lista .ab-compra-filtros { grid-template-columns: minmax(0, 1fr); }
+    .ab-compra-acciones { width: 100%; }
+    .ab-dialog .ab-compra-acciones button { flex: 1 0 auto; }
+}
+@media (max-width: 480px) and (min-height: 620px) {
+    .ab-dialog .ab-compra-pie { inset-block-end: -1rem; padding-block-end: 1rem; }
+}
